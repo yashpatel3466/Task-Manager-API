@@ -100,3 +100,15 @@ Import the collection from the `postman` folder.
 ## Author
 
 Yash Patel
+
+
+## Peer Review
+
+This project is submitted for peer review.
+
+Please review:
+- API endpoints
+- Validation
+- Error handling
+- Code structure
+- Database operations
